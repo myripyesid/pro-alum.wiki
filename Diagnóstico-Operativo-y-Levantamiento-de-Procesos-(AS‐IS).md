@@ -1,5 +1,3 @@
-# Diagnóstico Operativo y Levantamiento de Procesos (AS-IS)
-
 **Proyecto:** Sistema de Gestión Operativa y Comercial  
 **Autor:** Marbin Yesid Rivera Ciro  
 **Fecha:** 24/11/2026  

@@ -1,4 +1,3 @@
-# Manual de Procesos Estandarizados (TO-BE) y Reglas de Negocio
 
 **Proyecto:** Sistema de Gestión Operativa y Comercial  
 **Autor:** Marbin Yesid Rivera Ciro  

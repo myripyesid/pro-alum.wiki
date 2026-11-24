@@ -102,9 +102,7 @@ Para la fase inicial del sistema, se establecen **4 perfiles operativos** con re
 | **Insumos y Caja Menor** | Ver / Registrar / Aprobar | Ver / Registrar / Gestionar inventario | Registrar gastos de caja menor propios (con soporte) | Solo botón de alerta de insumos faltantes |
 | **Dashboard Financiero y KPIs** | Acceso total | Acceso total | Solo métricas comerciales y ranking | Sin acceso |
 
-```
 
----
 
 
 
